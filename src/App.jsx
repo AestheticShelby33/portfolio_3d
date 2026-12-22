@@ -268,9 +268,6 @@ export default function App() {
                       </div>
                     </div>
                     <div className="exp-meta">
-                      <span className="status-badge" style={{ color: 'var(--amber)' }}>
-                        {EDUCATION.metric}
-                      </span>
                       <span>{EDUCATION.period}</span>
                     </div>
                   </div>

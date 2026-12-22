@@ -33,7 +33,7 @@ function getCommandOutput(rawCmd) {
           (e) => `[${e.status}] ${e.role} @ ${e.company} (${e.period})\n  ▸ ${e.highlights[0]}`
         ),
         '',
-        `[EDU] ${EDUCATION.degree} — ${EDUCATION.school} (${EDUCATION.period}, ${EDUCATION.metric})`,
+        `[EDU] ${EDUCATION.degree} — ${EDUCATION.school} (${EDUCATION.period})`,
       ].join('\n');
     case 'projects':
       return PROJECTS.map(

@@ -58,7 +58,6 @@ export const EDUCATION = {
   degree: 'B.Tech in Electrical Engineering',
   period: 'July 2021 — June 2025',
   location: 'Silchar, Assam',
-  metric: 'CGPA: 7.26',
 };
 
 export const PROJECTS = [
