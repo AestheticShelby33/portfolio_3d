@@ -7,7 +7,7 @@ export const PROFILE = {
   experienceSummary: '~1.8 yrs experience',
   tagline: 'Engineering distributed backends, AI-powered workflows, and interfaces that feel alive.',
   bio: [
-    "I'm a Software Development Engineer at GlobalLogic who builds resilient microservices, event-driven data pipelines, and practical AI tooling.",
+    "I'm a Software Development Engineer at Hitachi Digital who builds resilient microservices, event-driven data pipelines, and practical AI tooling.",
     'From Agentic RAG workflows powered by vector and graph databases to full-stack React, Angular, and Spring Boot systems, I love turning complex engineering problems into fast, reliable products.',
   ],
   email: 'altonmartin3333@gmail.com',
@@ -24,7 +24,7 @@ export const PROFILE = {
 export const EXPERIENCE = [
   {
     id: 'gl-sde',
-    company: 'GlobalLogic',
+    company: 'Hitachi Digital',
     role: 'Software Development Engineer',
     period: 'Oct 2025 — Present',
     location: 'Bengaluru, India',
@@ -38,7 +38,7 @@ export const EXPERIENCE = [
   },
   {
     id: 'gl-intern',
-    company: 'GlobalLogic',
+    company: 'Hitachi Digital',
     role: 'Software Development Intern',
     period: 'Mar 2025 — Oct 2025',
     location: 'Bengaluru, India',

@@ -12,7 +12,7 @@ function getCommandOutput(rawCmd) {
       return [
         'Available commands:',
         '  whoami      — About Alton Kumar Das',
-        '  experience  — GlobalLogic roles & NIT Silchar',
+        '  experience  — Hitachi Digital roles & NIT Silchar',
         '  projects    — Volt, ReactiFI.ai, EssentialsAI',
         '  skills      — Languages, Backend, Cloud, AI',
         '  cert        — AWS Solutions Architect badge',
