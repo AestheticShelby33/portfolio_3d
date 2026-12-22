@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="55%" stop-color="#00c4b4" />
+      <stop offset="100%" stop-color="#ff2e93" />
+    </linearGradient>
+    <linearGradient id="screenBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#062024" />
+      <stop offset="100%" stop-color="#020b0e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded obsidian badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#05060c" stroke="url(#borderGlow)" stroke-width="2.5" />
+
+  <!-- CRT Monitor Outer Shell -->
+  <rect x="10" y="13" width="44" height="33" rx="6" fill="#131c2e" stroke="#2c3e5e" stroke-width="1.5" />
+
+  <!-- CRT Inner Phosphor Screen -->
+  <rect x="14" y="17" width="36" height="23" rx="3.5" fill="url(#screenBg)" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.7" />
+
+  <!-- Terminal Prompt ">_" -->
+  <path d="M21 24 L27.5 28.5 L21 33" fill="none" stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="31.5" y1="33" x2="41.5" y2="33" stroke="#ff2e93" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Subtle CRT Scanline Highlight -->
+  <line x1="16" y1="21" x2="48" y2="21" stroke="#00f5d4" stroke-width="0.7" stroke-opacity="0.22" />
+
+  <!-- Monitor LED indicators -->
+  <circle cx="46" cy="43" r="1.4" fill="#00f5d4" />
+  <circle cx="41" cy="43" r="1.4" fill="#ffb703" />
+
+  <!-- CRT Stand -->
+  <rect x="26" y="46" width="12" height="3.5" rx="1" fill="#1d2a42" />
+  <rect x="19" y="49.5" width="26" height="3.5" rx="1.75" fill="#2c3e5e" />
+</svg>
